@@ -1,4 +1,4 @@
-# Hi 👋, I'm Namdev More
+# Hi 👋, I'm Namdev Shinde
 
 ### AI Engineer | Data Analyst | Data Engineering Enthusiast
 
